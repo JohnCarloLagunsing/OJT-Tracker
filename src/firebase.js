@@ -6,15 +6,15 @@ import { getAnalytics } from "firebase/analytics";
 // Replace these values with your actual Firebase project configuration
 // You can also use environment variables: import.meta.env.VITE_FIREBASE_API_KEY
 
-  const firebaseConfig = {
-    apiKey: "AIzaSyApgC57x51mHq2eM_A4cwBBfQ_zkShUg_o",
-    authDomain: "ojt--tracker.firebaseapp.com",
-    projectId: "ojt--tracker",
-    storageBucket: "ojt--tracker.firebasestorage.app",
-    messagingSenderId: "950858825559",
-    appId: "1:950858825559:web:4333228b2599b88bfdc812",
-    measurementId: "G-41583KJGR0"
-  };
+const firebaseConfig = {
+  apiKey: import.meta.env.VITE_FIREBASE_API_KEY,
+  authDomain: import.meta.env.VITE_FIREBASE_AUTH_DOMAIN,
+  projectId: import.meta.env.VITE_FIREBASE_PROJECT_ID,
+  storageBucket: import.meta.env.VITE_FIREBASE_STORAGE_BUCKET,
+  messagingSenderId: import.meta.env.VITE_FIREBASE_MESSAGING_SENDER_ID,
+  appId: import.meta.env.VITE_FIREBASE_APP_ID,
+  measurementId: import.meta.env.VITE_FIREBASE_MEASUREMENT_ID
+};
   
 // Initialize Firebase
 const app = initializeApp(firebaseConfig);
